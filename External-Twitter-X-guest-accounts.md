@@ -77,7 +77,7 @@ This file must have the following format, with with or more guest accounts infor
 }
 ````
 The only mandatory fields per guest account information are **oauth_token** and **oauth_token_secret**. 
-The **created_at** field is recommended because it must reflect to time of the guest account creation. If not present, the time of import will be used.
+The **created_at** field is recommended because it must reflect the time of the guest account creation. If not present, the time of import will be used.
 
 From Squawker simply go to Settings / Data then click on Import and select the JSON file with the guest accounts information.
 That's it!.
