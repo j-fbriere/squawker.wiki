@@ -52,3 +52,32 @@ The information outputted should look like (formatted for clarity):
 ````
 
 # Import Twitter/X guest accounts into Squawker
+
+A JSON file with the guest accounts information must be available on the device.
+This file must have the following format, with with or more guest accounts information:
+````
+{
+  "guestAccounts": [
+    {
+      "id_str": "...",
+      "screen_name": "...",
+      "oauth_token": "...",
+      "oauth_token_secret": "...",
+      "created_at": "yyyy-MM-ddTHH:mm:ss.000"
+    },
+    {
+      "id_str": "...",
+      "screen_name": "...",
+      "oauth_token": "...",
+      "oauth_token_secret": "...",
+      "created_at": "yyyy-MM-ddTHH:mm:ss.000"
+    },
+    ...
+  ]
+}
+````
+The only mandatory fields per guest account information are **oauth_token** and **oauth_token_secret**. 
+The **created_at** field is recommended because it must reflect to time of the guest account creation. If not present, the time of import will be used.
+
+From Squawker simply go to Settings / Data then click on Import and select the JSON file with the guest accounts information.
+That's it!.
