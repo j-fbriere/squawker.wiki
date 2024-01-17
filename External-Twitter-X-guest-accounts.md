@@ -45,7 +45,7 @@ The information outputted should look like (formatted for clarity):
       "screen_name": "...",
       "oauth_token": "...",
       "oauth_token_secret": "...",
-      "created_at": "yyyy-MM-ddTHH:mm:ss"
+      "created_at": "yyyy-MM-ddTHH:mm:ss.000"
     }
   ]
 }
